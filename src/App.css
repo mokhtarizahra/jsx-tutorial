@@ -1,38 +1,24 @@
-.App {
-  text-align: center;
+.container {
+	display: flex;
+	flex-direction:column;
+    align-items:center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+button{
+	font-size: 2em;      /* Larger font size for emojis */
+	border: 0;           /* Remove button border */
+	padding: 0;          /* Remove default button padding */
+	background: none;    /* Remove background color */
+	cursor: pointer;     /* Change mouse pointer to clickable */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+ul{
+	display: flex;       /* Display list items horizontally */
+	padding: 0;          /* Remove padding inside list */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+li{
+	margin: 0 20px;      /* Spacing between list items */
+	list-style: none;    /* Remove default list markup */
+	padding: 0;
 }
